@@ -20,13 +20,11 @@ orange-cur .cur-rp-simple-text > div {
     letter-spacing: -.5px;
 }
 
-orange-cur d {
-    color: var(--fiche-couleur);
+orange-cur d2 {
     font-weight: 500;
     letter-spacing: .5px;
     filter: brightness(1.2);
     width: 82%;
     display: inline-block;
     font-family:var(--sans) !important;
-
 }

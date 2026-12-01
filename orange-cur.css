@@ -1,7 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
 @import url('https://db.onlinewebfonts.com/c/b76e589398b734c21453bb17d93dd7ff?family=PP+Neue+Montreal+Medium');
 
+orange-cur .cur-rp-simple{background:color-mix(in srgb,var(--neutralDark) 60%,black)}[data-color-scheme="light"] orange-cur .cur-rp-simple{background:color-mix(in srgb,var(--neutralDarker) 50%,white)}
+
 orange-cur {
+    
 --accent1:#c4a66b;
 --frame-soft: color-mix(in srgb, var(--fiche-couleur) 30%, transparent);
 }

@@ -2,6 +2,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
 @import url('https://db.onlinewebfonts.com/c/b76e589398b734c21453bb17d93dd7ff?family=PP+Neue+Montreal+Medium');
 
+bloom .cur-rp-simple{background:color-mix(in srgb,var(--neutralDark) 60%,black)}
+[data-color-scheme="light"] bloom .cur-rp-simple{background:color-mix(in srgb,var(--neutralDarker) 50%,white)}bloom b2{filter:saturate(0.7)brightness(1.2)}
+
 bloom .cur-rp-simple {
     border: 1px solid var(--frame-soft);
     width: 570px;
@@ -17,7 +20,7 @@ bloom .cur-rp-simple-text > div {
 }
 
 bloom d {
-    font-weight: 600;
+    font-weight: 500;
     letter-spacing: .5px;
     filter: brightness(1.2);
     width: 80%;

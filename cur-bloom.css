@@ -5,6 +5,7 @@
 bloom .cur-rp-simple{background:color-mix(in srgb,var(--neutralDark) 60%,black)}
 [data-color-scheme="light"] bloom .cur-rp-simple{background:color-mix(in srgb,var(--neutralDarker) 50%,white)}bloom b2{filter:saturate(1)}
 [data-color-scheme="dark"] bloom f4,[data-color-scheme="dark"] bloom f3,[data-color-scheme="dark"] bloom f1{filter:brightness(1)} 
+[data-color-scheme="dark"] bloom d{filter:brightness(1.35) !important}
 
 bloom .cur-rp-simple {
     border: 1px solid var(--frame-soft);

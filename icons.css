@@ -19,16 +19,14 @@
   flex: none;
   width: 30px;
   height: 30px;
-  box-sizing: border-box;
-  border-radius: 50%;
-  border: 1px solid color-mix(in srgb, var(--accent2) 50%, transparent);
-  background: var(--neutralDark);
   align-items: center;
   justify-content: center;
 }
 
 .cur-bottin-icon i {
-  font-size: 15px;
+  display: block;
+  font-size: 17px;
+  line-height: 1;
   color: color-mix(in srgb, var(--ink) 80%, transparent);
 }
 

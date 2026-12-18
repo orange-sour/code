@@ -1,0 +1,38 @@
+/* ----- Bottin des icônes ----- */
+
+.cur-bottin {
+  text-align: left;
+  font-size: 13.5px;
+  padding: 4px 6px;
+}
+
+.cur-bottin-entry {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 4px;
+  border-bottom: 1px solid color-mix(in srgb, var(--accent2) 18%, transparent);
+}
+
+.cur-bottin-icon {
+  display: inline-flex;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--accent2) 50%, transparent);
+  background: var(--neutralDark);
+  align-items: center;
+  justify-content: center;
+}
+
+.cur-bottin-icon i {
+  font-size: 15px;
+  color: color-mix(in srgb, var(--ink) 80%, transparent);
+}
+
+.cur-bottin-member {
+  margin-left: auto;
+  opacity: 0.85;
+}

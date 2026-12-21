@@ -15,4 +15,4 @@ bbsign .sz{left:262px;top:30px;transform:rotate(1deg)}.sm img{filter:grayscale(1
 bbsign .sz img{filter:grayscale(1)contrast(1.2)brightness(1.2)}
 bbsign .banniere span{display:block;font:26px/1 var(--script)!important;white-space:nowrap;color:#eee;letter-spacing:.5px}
 
-bbsign{--frame-line:rgba(191, 156, 118, .5);--accent1:var(--ink)!important;--accent2:#BC432B !important;--accentClrDark: var(--accent2) !important;--signature-gradient: linear-gradient(120deg, #000, #141414 58%, var(--accent2));}
+bbsign{--frame-line:rgba(191, 156, 118, .5) !important;--accent1:var(--ink)!important;--accent2:#BC432B !important;--accentClrDark: var(--accent2) !important;--signature-gradient: linear-gradient(120deg, #000, #141414 58%, var(--accent2));}

@@ -63,6 +63,8 @@
 
 .cur-rp-simple.cur-blue .cur-rp-simple-head t2 {
   display: inline-block;
+  padding: .25em .4em;      /* place pour les boucles de la police, sinon le dégradé les coupe */
+  margin: -.25em -.4em;     /* la même valeur en négatif : le titre ne bouge pas */
   background: linear-gradient(var(--angle), var(--saumon-degrade), var(--bleu));
   -webkit-background-clip: text;
   background-clip: text;

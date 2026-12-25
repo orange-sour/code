@@ -17,7 +17,6 @@
   --saumon: #DC8E7F;           /* dialogues <d> et <f1> */
   --saumon-degrade: #DC8E7F;   /* le saumon des dégradés */
   --gif: #DD9284;              /* teinte du gif */
-  --gif-lumiere: 1.5;          /* 1 = plus sombre, 2 = plus lumineux */
   --angle: 60deg;              /* sens des dégradés */
 }
 
@@ -59,12 +58,7 @@
 .cur-rp-simple.cur-blue .cur-rp-simple-head > figure {
   width: 78px;
   height: 78px;
-  background: var(--gif);
-}
-
-.cur-rp-simple.cur-blue .cur-rp-simple-head > figure > img {
-  filter: grayscale(1) brightness(var(--gif-lumiere));
-  mix-blend-mode: multiply;
+  --fiche-couleur: var(--gif);  /* filtre normal du forum, avec cette teinte */
 }
 
 .cur-rp-simple.cur-blue .cur-rp-simple-head t2 {

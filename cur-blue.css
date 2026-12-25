@@ -1,0 +1,125 @@
+/* =========================================================
+   Fiche RP « cur-blue » pour Coming Up Roses
+   ---------------------------------------------------------
+   Dans le message :
+   <article class="cur-rp-simple cur-blue"> … </article>
+   La base (cur-rp-simple) vient de la feuille du forum.
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://db.onlinewebfonts.com/c/b76e589398b734c21453bb17d93dd7ff?family=PP+Neue+Montreal+Medium');
+
+/* ---------- RÉGLAGES : les couleurs ---------- */
+
+/* mode sombre */
+.cur-blue {
+  --bleu: #8299F0;             /* couleur principale */
+  --saumon: #DC8E7F;           /* dialogues <d> et <f1> */
+  --saumon-degrade: #DC8E7F;   /* le saumon des dégradés */
+  --gif: #DD9284;              /* teinte du gif */
+  --gif-lumiere: 1.5;          /* 1 = plus sombre, 2 = plus lumineux */
+  --angle: 60deg;              /* sens des dégradés */
+}
+
+/* mode clair */
+[data-color-scheme="light"] .cur-blue {
+  --bleu: #33436E;
+  --saumon: #B85A3A;
+  --saumon-degrade: #D07456;
+}
+
+.cur-blue {
+  /* cadre de la fiche : 72% = plus bas, plus foncé ; 35% = force du trait */
+  --cadre: color-mix(in srgb, color-mix(in srgb, var(--bleu) 72%, black) 35%, transparent);
+
+  --etiquettes: color-mix(in srgb, var(--bleu) 82%, black);  /* sous le titre */
+
+  /* les couleurs lues par les balises du forum */
+  --accent1: var(--ink);
+  --accent2: var(--bleu);
+  --fiche-couleur: var(--bleu);
+  --group-color: var(--saumon);
+  --frame-soft: color-mix(in srgb, var(--bleu) 35%, transparent);
+}
+
+/* ---------- La fiche ---------- */
+
+.cur-rp-simple.cur-blue {
+  width: 570px;
+  border: 1px solid var(--cadre);
+  background: color-mix(in srgb, var(--neutralDark) 60%, black);
+}
+
+[data-color-scheme="light"] .cur-rp-simple.cur-blue {
+  background: color-mix(in srgb, var(--neutralDarker) 50%, white);
+}
+
+/* ---------- Le haut : gif, titre, étiquettes ---------- */
+
+.cur-rp-simple.cur-blue .cur-rp-simple-head > figure {
+  width: 78px;
+  height: 78px;
+  background: var(--gif);
+}
+
+.cur-rp-simple.cur-blue .cur-rp-simple-head > figure > img {
+  filter: grayscale(1) brightness(var(--gif-lumiere));
+  mix-blend-mode: multiply;
+}
+
+.cur-rp-simple.cur-blue .cur-rp-simple-head t2 {
+  display: inline-block;
+  background: linear-gradient(var(--angle), var(--saumon-degrade), var(--bleu));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: none;
+}
+
+.cur-rp-simple.cur-blue .cur-rp-simple-head span { margin-top: -10px; }
+
+.cur-rp-simple.cur-blue .cur-rp-simple-head :is(b2, b2 f1) { color: var(--etiquettes) !important; }
+.cur-rp-simple.cur-blue .cur-rp-simple-head b2 {
+  border-color: currentColor !important;
+  opacity: .85;
+}
+
+/* ---------- Le texte ---------- */
+
+.cur-rp-simple.cur-blue .cur-rp-simple-text > div {
+  height: 380px;
+  margin-bottom: 30px;
+  padding: 0 24px 0 10px;
+  overflow-y: auto !important;
+  opacity: .85;
+  font-family: Lora, serif;
+  letter-spacing: -.5px;
+  line-height: 1.66;
+}
+
+/* dialogues */
+.cur-blue d {
+  display: inline-block;
+  width: 80%;
+  color: var(--saumon) !important;
+  font-family: 'PP Neue Montreal Medium', sans-serif;
+  font-weight: 500;
+  letter-spacing: .5px;
+}
+
+/* balises du forum */
+.cur-blue b1 { display: inline !important; }
+.cur-blue .cur-rp-simple-text f1 { color: var(--saumon) !important; }
+.cur-blue .cur-rp-simple-text f3 { color: var(--bleu) !important; line-height: 0; }
+
+.cur-blue b8 {
+  background: linear-gradient(var(--angle), var(--bleu), var(--saumon-degrade)) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent;
+}
+
+/* pas d'éclaircissement en mode sombre : le même bleu partout */
+[data-color-scheme] .cur-blue :is(b1, b2, b6, b8, f2) { filter: none !important; }
+[data-color-scheme] .cur-blue :is(tt2, f1, f3, f4) { filter: brightness(1); }
